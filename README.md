@@ -37,6 +37,9 @@ Text-Simplifier-ChatBot/
 
 ---
 
+
+---
+
 ## Installation
 
 1. Clone the repository:
@@ -55,22 +58,27 @@ venv\Scripts\activate
 source venv/bin/activate
 Install dependencies:
 
-
+bash
+Copy code
 pip install -r requirements.txt
 If requirements.txt is not included, install manually:
 
+bash
+Copy code
 pip install fastapi uvicorn streamlit transformers torch
 Running the API
 Start the FastAPI server:
 
-
+bash
+Copy code
 python -m uvicorn main:app --host 127.0.0.1 --port 8000 --reload
 Visit Swagger UI: http://127.0.0.1:8000/docs
 
 Running the Streamlit Frontend
 Open a new terminal and run:
 
-
+bash
+Copy code
 streamlit run streamlit_app.py
 The web interface will open in your default browser.
 
@@ -80,12 +88,15 @@ API Usage
 Endpoint: POST /simplify
 Input JSON:
 
-
+json
+Copy code
 {
   "text": "Your complex sentence here."
 }
+Output JSON:
 
-
+json
+Copy code
 {
   "simplified": "Simplified version of your text."
 }
